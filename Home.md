@@ -93,7 +93,7 @@ Cada integrante debe proporcionar capturas de:
 ###  Enlaces Importantes
 
 - **Repositorio del Proyecto:** (https://github.com/Hola-Mundo25/holamundo25web)
-- **Documentación de Capturas:** []
+- **Documentación de Capturas:** (https://drive.google.com/drive/folders/1HWUTEAYEACHWklDIPeyT_wg24S00z0Pt?usp=sharing)
 - **Herramientas de Markdown:**
   - [Markdown Live Preview](https://markdownlivepreview.com/)
 
