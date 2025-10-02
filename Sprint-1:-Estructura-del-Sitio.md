@@ -1,6 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Sprint 1: Estructura del Sitio y Contenido del Equipo</h1>
+<hr>
 <h2>1. PLANNING</h2>
 <h3>Objetivos del Sprint</h3>
 <ul>
@@ -9,306 +10,571 @@
 <li>Desarrollar las páginas clave del portfolio</li>
 <li>Publicar contenido individual (CV) de cada miembro</li>
 <li>Establecer las bases para la navegación del sitio</li>
+<li>Implementar diseño responsive con Elementor</li>
 </ul>
 <h3>Duración</h3>
-<p><strong>Semana 1</strong> | <strong>Fecha Inicio:</strong> [12/09/25] | <strong>Fecha Fin:</strong> [19/09/25]</p>
-<h3>Roles y Responsabilidades</h3>
-<ul>
-<li><strong>Usuario 1:</strong> Marcos Piza - Gestión de usuarios, menú principal y publicación de cv</li>
-<li><strong>Usuario 2:</strong> Lisandro Cisterna - Páginas Inicio, Presentación y publicación de cv</li>
-<li><strong>Usuario 3:</strong> Ivo Konstantinow - Página de Contacto, estructura del site y publicación de cv</li>
-<li><strong>Usuario 4:</strong> Fernando Cazon - Configuración general, gestión de contenido, publicación de cv</li>
-<li><strong>Usuario 5:</strong> Pilar Molina - Publicación de cv</li>
-</ul>
-<h3>Alcance del Sprint</h3>
-<p>✅ Gestión completa de usuarios del equipo<br>
-✅ Menú de navegación principal implementado<br>
-✅ Páginas core del sitio creadas<br>
-✅ CV individuales publicados<br>
-✅ Formulario de contacto funcional</p>
-<hr>
-<h2>2. REVISAR DOCUMENTACIÓN</h2>
-<h3>Requisitos Técnicos Verificados</h3>
-<ul>
-<li>[x] WordPress instalado y funcionando</li>
-<li>[x] Tema compatible con estructura de menús</li>
-<li>[x] Capacidad para múltiples usuarios administradores</li>
-<li>[x] Plugins necesarios: Elementor, Resume Builder, Contact Form 7</li>
-</ul>
-<h3>Estructura de Menú Planificada</h3>
-<pre><code>📋 Menú Principal
-├── 🏠 Inicio (Home)
-├── 📄 Presentación
-├── 👥 Integrantes
-│   ├── CV [Marcos Piza]
-│   ├── CV [Ivo Konstantinow]
-│   └── CV [Pilar Molina]
-|   └── CV [Lisandro Cisterna]
-|   └── CV [Fernando Cazon]
-├── 💻 Tecnologías (preparado para Sprint 2)
-├── 💼 Experiencia Laboral (preparado para Sprint 2)
-└── 📧 Contacto
-</code></pre>
-<h3>Páginas a Crear</h3>
-<h4>Página "Inicio"</h4>
-<ul>
-<li><strong>Función:</strong> Redirige siempre al home del sitio</li>
-<li><strong>Contenido:</strong> Sección "Quiénes Somos" con presentación</li>
-<li><strong>Configuración:</strong> Establecida como página frontal en Ajustes &gt; Lectura</li>
-</ul>
-<h4>Página "Presentación"</h4>
-<ul>
-<li><strong>Función:</strong> Portada institucional del sitio</li>
-<li><strong>Contenido requerido:</strong>
-<ul>
-<li>Misión del equipo</li>
-<li>Visión del proyecto</li>
-<li>Consignas de valoración</li>
-<li>Listado de integrantes</li>
-</ul>
-</li>
-</ul>
-<h4>Páginas de CV (Individuales)</h4>
-<ul>
-<li><strong>Cantidad:</strong> 5 páginas (una por integrante)</li>
-<li><strong>Autor:</strong> Cada página publicada por su respectivo usuario</li>
-<li><strong>Ubicación:</strong> Submenú de "Integrantes"</li>
-<li><strong>Formato:</strong> CV profesional completo</li>
-</ul>
-<h4>Página "Contacto"</h4>
-<ul>
-<li><strong>Contenido mínimo requerido:</strong>
-<ul>
-<li>Formulario de contacto funcional</li>
-<li>Email de contacto del equipo</li>
-<li>Enlaces a redes sociales</li>
-<li>Información web adicional</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h2>3. REGISTRO DE PLANNING EN WIKI</h2>
-<h3>Configuración de Usuarios Realizada</h3>
+<p><strong>Semana 1</strong> | <strong>Fecha Inicio:</strong> 12/09/25 | <strong>Fecha Fin:</strong> 19/09/25</p>
+<h3>Equipo de Trabajo</h3>
 
-Usuario | Formato | Rol | Estado
+Integrante | Usuario WordPress | Rol en el Proyecto | Avatar
 -- | -- | -- | --
-Marcos Piza | [Mpiza] | Administrador | ✅ Creado
-Ivo Konstantinow | [Ikonstantinow] | Administrador | ✅ Creado
-Fernando Cazon | [Fcazon] | Administrador | ✅ Creado
-Pilar Molina | [Pmolina] | Administrador | ✅ Creado
-Lisandro Cisterna | [Lisandro] | Administrador | ✅ Creado
+Marcos Piza | mpiza | Desarrollador Web & Scrum Master | 🦁 León (Liderazgo)
+Lisandro Cisterna | lcisterna | Desarrollador Frontend | 🦊 Zorro (Astucia)
+Fernando Cazon | fcazon | Desarrollador Backend | 🦦 Nutria (Trabajo en equipo)
+Micaela Perez Maggetti | mperezmaggetti | Diseñadora UX/UI | 🕊️ Paloma (Creatividad)
+Ivo Konstantinow | ikonstantinow | Especialista en Base de Datos | 🐉 Dragón (Poder y conocimiento)
 
 
-<h3>Menú Principal Configurado</h3>
-<p><strong>Nombre del Menú:</strong> Menú Principal<br>
-<strong>Ubicación:</strong> Header/Navegación Principal<br>
-<strong>Items configurados:</strong> 6 opciones principales</p>
-<pre><code>Configuración del Menú:
-- Inicio (Página: Inicio)
-- Presentación (Página: Presentación)
-- Integrantes (Submenú)
-  ↳ CV Nombre 1
-  ↳ CV Nombre 2
-  ↳ CV Nombre 3
-  ↳ CV Nombre 4
-  ↳ CV Nombre 5
-- Tecnologías (Espacio para Sprint 2)
-- Experiencia Laboral (Espacio para Sprint 2)
-- Contacto (Página: Contacto)
-</code></pre>
-<h3>Configuración WordPress Ajustada</h3>
-<p><strong>Ajustes &gt; Lectura:</strong></p>
+<hr>
+<h2>🌐 URLs del Proyecto</h2>
 <ul>
-<li>Página de inicio: "Inicio"</li>
-<li>Página de entradas: </li>
+<li><strong>🌍 Sitio en Producción:</strong> http://hola-mundo25.page.gd/</li>
+<li><strong>⚙️ Panel Administrativo:</strong> http://hola-mundo25.page.gd/wp-admin</li>
+<li><strong>📁 Repositorio GitHub:</strong> https://github.com/Hola-Mundo25/holamundo25web</li>
+<li><strong>📸 Drive de Evidencias:</strong> https://drive.google.com/drive/folders/1HWUTEAYEACHWklDIPeyT_wg24S00z0Pt?usp=sharing</li>
 </ul>
-<p><strong>Ajustes &gt; Enlaces Permanentes:</strong></p>
+<h3>Credenciales de Acceso</h3>
 <ul>
-<li>Estructura: </li>
+<li><strong>Usuario administrador:</strong> admin</li>
+<li><strong>Contraseña:</strong> holamundo25</li>
+<li>⚠️ <em>Credenciales solo para el equipo de desarrollo</em></li>
 </ul>
 <hr>
-<h2>4. ISSUES EN KANBAN</h2>
-<h3>4.1 Asignar Issues</h3>
-<h4>Issue #1: Gestión de Usuarios</h4>
+<h2>📝 Notas del Sprint 1</h2>
+<h3>✅ Logros Destacados</h3>
 <ul>
-<li><strong>Título:</strong> Crear usuarios de administrador para cada integrante</li>
-<li><strong>Descripción:</strong> Configurar 3 usuarios administradores siguiendo el formato [pinicial][apellido]</li>
-<li><strong>Asignado a:</strong> [Usuario responsable]</li>
-<li><strong>Prioridad:</strong> Alta</li>
-<li><strong>Estado:</strong> ✅ Completado</li>
+<li>Todos los usuarios creados tienen privilegios de administrador</li>
+<li>Cada CV fue publicado por su respectivo autor para validación</li>
+<li>Implementación exitosa de diseño responsive con Elementor</li>
+<li>Sistema de avatares de animalitos implementado</li>
+<li>Sitio deployado exitosamente en InfinityFree</li>
 </ul>
-<h4>Issue #2: Estructura de Menú</h4>
+<h3>⚠️ Consideraciones</h3>
 <ul>
-<li><strong>Título:</strong> Diseñar e implementar menú de navegación principal</li>
-<li><strong>Descripción:</strong> Crear menú con 6 opciones principales incluyendo submenús para Integrantes</li>
-<li><strong>Asignado a:</strong> [Usuario responsable]</li>
-<li><strong>Prioridad:</strong> Alta</li>
-<li><strong>Estado:</strong> ✅ Completado</li>
+<li>Las secciones "Tecnologías" tienen páginas básicas que se expandirán en Sprint 2</li>
+<li>La sección "Experiencia Laboral" está en el menú pero sin contenido (preparada para Sprint 2 con blog)</li>
+<li>El formulario de contacto fue configurado con Contact Form 7</li>
+<li>Los permalinks están configurados como "Nombre de entrada"</li>
 </ul>
-<h4>Issue #3: Página Inicio</h4>
+<h3>🔧 Configuraciones Técnicas</h3>
 <ul>
-<li><strong>Título:</strong> Crear y configurar página de Inicio</li>
-<li><strong>Descripción:</strong> Desarrollar página home con sección "Quiénes Somos" y configurarla como página frontal</li>
-<li><strong>Asignado a:</strong> [Usuario responsable]</li>
-<li><strong>Prioridad:</strong> Alta</li>
-<li><strong>Estado:</strong> ✅ Completado</li>
-</ul>
-<h4>Issue #4: Página Presentación</h4>
-<ul>
-<li><strong>Título:</strong> Desarrollar página de Presentación institucional</li>
-<li><strong>Descripción:</strong> Incluir Misión, Visión, consignas de valoración y listado de integrantes</li>
-<li><strong>Asignado a:</strong> [Usuario responsable]</li>
-<li><strong>Prioridad:</strong> Alta</li>
-<li><strong>Estado:</strong> ✅ Completado</li>
-</ul>
-<h4>Issue #5: CV Individual - Usuario 1</h4>
-<ul>
-<li><strong>Título:</strong> Publicar CV personal [Nombre 1]</li>
-<li><strong>Descripción:</strong> Crear y publicar página de CV usando usuario propio</li>
-<li><strong>Asignado a:</strong> [Nombre 1]</li>
-<li><strong>Prioridad:</strong> Media</li>
-<li><strong>Estado:</strong> ✅ Completado</li>
-</ul>
-<h4>Issue #6: CV Individual - Usuario 2</h4>
-<ul>
-<li><strong>Título:</strong> Publicar CV personal [Nombre 2]</li>
-<li><strong>Descripción:</strong> Crear y publicar página de CV usando usuario propio</li>
-<li><strong>Asignado a:</strong> [Nombre 2]</li>
-<li><strong>Prioridad:</strong> Media</li>
-<li><strong>Estado:</strong> ✅ Completado</li>
-</ul>
-<h4>Issue #7: CV Individual - Usuario 3</h4>
-<ul>
-<li><strong>Título:</strong> Publicar CV personal [Nombre 3]</li>
-<li><strong>Descripción:</strong> Crear y publicar página de CV usando usuario propio</li>
-<li><strong>Asignado a:</strong> [Nombre 3]</li>
-<li><strong>Prioridad:</strong> Media</li>
-<li><strong>Estado:</strong> ✅ Completado</li>
-</ul>
-<h4>Issue #8: Página de Contacto</h4>
-<ul>
-<li><strong>Título:</strong> Implementar página de Contacto</li>
-<li><strong>Descripción:</strong> Crear página con formulario, email, redes sociales e info web</li>
-<li><strong>Asignado a:</strong> [Usuario responsable]</li>
-<li><strong>Prioridad:</strong> Alta</li>
-<li><strong>Estado:</strong> ✅ Completado</li>
-</ul>
-<h3>4.2 Gestionar Issues en Kanban</h3>
-<h4>Columnas del Kanban</h4>
-<p><strong>📋 Backlog</strong></p>
-<ul>
-<li>[Vacío - todos los issues fueron procesados]</li>
-</ul>
-<p><strong>🔄 En Progreso</strong></p>
-<ul>
-<li>[Vacío - todos los issues completados]</li>
-</ul>
-<p><strong>✅ Completado</strong></p>
-<ul>
-<li>Issue #1: Gestión de Usuarios</li>
-<li>Issue #2: Estructura de Menú</li>
-<li>Issue #3: Página Inicio</li>
-<li>Issue #4: Página Presentación</li>
-<li>Issue #5: CV Individual - Usuario 1</li>
-<li>Issue #6: CV Individual - Usuario 2</li>
-<li>Issue #7: CV Individual - Usuario 3</li>
-<li>Issue #8: CV Individual - Usuario 4</li>
-<li>Issue #9: CV Individual - Usuario 5</li>
-<li>Issue #10: Página de Contacto</li>
+<li>WordPress configurado en modo multiusuario</li>
+<li>Elementor como constructor principal de páginas</li>
+<li>Contact Form 7 configurado para envíos de email</li>
+<li>Resume Builder utilizado para CVs profesionales</li>
 </ul>
 <hr>
-<h2>Evidencias Requeridas</h2>
-<h3>Capturas Necesarias (cada integrante)</h3>
-<ol>
-<li><strong>Panel de Usuarios WordPress</strong>
-<ul>
-<li>Listado de usuarios creados con rol de administrador</li>
-</ul>
-</li>
-<li><strong>Configuración de Menú</strong>
-<ul>
-<li>https://drive.google.com/drive/u/0/folders/1ZbOh0po2KCOp_kxjSQrDoM8QXvcutq64</li>
-</ul>
-</li>
-<li><strong>Página Inicio</strong>
-<ul>
-<li>https://drive.google.com/drive/u/0/folders/1ZbOh0po2KCOp_kxjSQrDoM8QXvcutq64</li>
-</ul>
-</li>
-<li><strong>Página Presentación</strong>
-<ul>
-<li>https://drive.google.com/drive/u/0/folders/1ZbOh0po2KCOp_kxjSQrDoM8QXvcutq64</li>
-</ul>
-</li>
-<li><strong>CV Personal</strong>
-<ul>
-<li>Cada integrante debe capturar su propia página de CV publicada</li>
-<li>https://drive.google.com/drive/u/0/folders/1ZbOh0po2KCOp_kxjSQrDoM8QXvcutq64</li>
-</ul>
-</li>
-<li><strong>Tecnologías</strong>
-<ul>
-<li>Expresar y detallar cada tecnología utilizada por el equipo (Mayor detalle en Sprint 2)</li>
-<li>https://drive.google.com/drive/u/0/folders/1ZbOh0po2KCOp_kxjSQrDoM8QXvcutq64</li>
-</ul>
-</li>
-<li><strong>Nuestros proyectos</strong>
-<ul>
-<li>https://drive.google.com/drive/u/0/folders/1ZbOh0po2KCOp_kxjSQrDoM8QXvcutq64</li>
-</ul>
-</li>
-<li><strong>Página de Contacto</strong>
-<ul>
-<li>https://drive.google.com/drive/u/0/folders/1ZbOh0po2KCOp_kxjSQrDoM8QXvcutq64</li>
-</ul>
-</li>
-</ol>
-<p><strong>📁 Almacenamiento:</strong> Las capturas se subirán a Drive y se vinculará el documento en esta WIKI.</p>
-<hr>
-<h2>Checklist de Validación</h2>
-<ul>
-<li>[x] Todos los integrantes tienen usuario de administrador creado</li>
-<li>[x] Menú principal está visible en el sitio público</li>
-<li>[x] Página Inicio configurada como home y funcional</li>
-<li>[x] Página Presentación incluye Misión y Visión</li>
-<li>[x] Los 5 CV están publicados por sus respectivos autores</li>
-<li>[x] Página de Contacto tiene al menos 3 formas de contacto</li>
-<li>[x] Submenú "Integrantes" contiene los 5 CV</li>
-<li>[x] Navegación del sitio es intuitiva y funcional</li>
-</ul>
-<hr>
-<h2>Notas del Sprint 1</h2>
-<ul>
-<li>✅ Todos los usuarios creados tienen privilegios de administrador</li>
-<li>✅ Cada CV fue publicado por su respectivo autor para validación</li>
-<li>⚠️ Las secciones "Tecnologías" y "Experiencia Laboral" están en el menú pero sin contenido (preparadas para Sprint 2)</li>
-<li>📌 El formulario de contacto requiere plugin instalado (Contact Form 7, WPForms, etc.)</li>
-<li>📌 Verificar que los permalinks estén configurados correctamente</li>
-</ul>
-<hr>
-<h2>Enlaces Importantes</h2>
-<ul>
-<li><strong>Repositorio del Proyecto:</strong> https://github.com/Hola-Mundo25/holamundo25web</li>
-<li><strong>Documentación de Capturas:</strong> https://drive.google.com/drive/folders/1HWUTEAYEACHWklDIPeyT_wg24S00z0Pt?usp=sharing</li>
-<li><strong>Sitio en Producción:</strong> https://hola-mundo25.page.gd/</li>
-</ul>
-<hr>
-<h2>Retrospectiva</h2>
+<h2>🔄 Retrospectiva</h2>
 <h3>¿Qué funcionó bien?</h3>
 <ul>
-<li>[A completar por el equipo]</li>
+<li>Excelente coordinación del equipo para la creación de usuarios y contenido</li>
+<li>Implementación efectiva de Elementor para diseño responsive</li>
+<li>Cada integrante cumplió con la publicación de su CV</li>
+<li>Deployment exitoso en InfinityFree sin mayores inconvenientes</li>
+<li>Sistema de avatares agregó personalidad al equipo</li>
 </ul>
 <h3>¿Qué podemos mejorar?</h3>
 <ul>
-<li>[A completar por el equipo]</li>
+<li>Optimizar el tiempo de carga de páginas con Elementor</li>
+<li>Establecer una guía de estilo más consistente desde el inicio</li>
+<li>Mejorar la comunicación sobre cambios en la estructura del menú</li>
 </ul>
 <h3>Lecciones Aprendidas</h3>
 <ul>
-<li>[A completar por el equipo]</li>
+<li>La importancia de configurar correctamente los permalinks desde el inicio</li>
+<li>Elementor facilita el diseño pero requiere cuidado con el performance</li>
+<li>La publicación individual de CVs garantiza la autoría y validación</li>
+<li>El sistema de avatares mejoró la identidad del equipo</li>
 </ul>
 <hr>
-<p><strong>📅 Última Actualización:</strong> [19/09/25]<br>
-<strong>📊 Estado:</strong> Sprint 1 Completado<br>
+<p><strong>📅 Última Actualización:</strong> 19/09/25<br>
+<strong>📊 Estado:</strong> ✅ Sprint 1 Completado<br>
+<strong>🏆 Versión:</strong> 1.0.0<br>
 <strong>➡️ Siguiente Sprint:</strong> Sprint 2 - Contenido Técnico y Finalización</p></body></html><!--EndFragment-->
 </body>
-</html>
+</html># Sprint 1: Estructura del Sitio y Contenido del Equipo
+
+---
+
+## 1. PLANNING
+
+### Objetivos del Sprint
+- Implementar la estructura principal de navegación del sitio
+- Crear y configurar usuarios para cada integrante del equipo
+- Desarrollar las páginas clave del portfolio
+- Publicar contenido individual (CV) de cada miembro
+- Establecer las bases para la navegación del sitio
+- Implementar diseño responsive con Elementor
+
+### Duración
+**Semana 1** | **Fecha Inicio:** 12/09/25 | **Fecha Fin:** 19/09/25
+
+### Equipo de Trabajo
+
+| Integrante | Usuario WordPress | Rol en el Proyecto | Avatar |
+|------------|-------------------|-------------------|--------|
+| Marcos Piza | mpiza | Desarrollador Web & Scrum Master | 🦁 León (Liderazgo) |
+| Lisandro Cisterna | lcisterna | Desarrollador Frontend | 🦊 Zorro (Astucia) |
+| Fernando Cazon | fcazon | Desarrollador Backend | 🦦 Nutria (Trabajo en equipo) |
+| Micaela Perez Maggetti | mperezmaggetti | Diseñadora UX/UI | 🕊️ Paloma (Creatividad) |
+| Ivo Konstantinow | ikonstantinow | Especialista en Base de Datos | 🐉 Dragón (Poder y conocimiento) |
+
+### Roles y Responsabilidades
+- **Marcos Piza:** Gestión de usuarios, menú principal y publicación de CV
+- **Lisandro Cisterna:** Páginas Inicio, Presentación y publicación de CV
+- **Ivo Konstantinow:** Página de Contacto, estructura del site y publicación de CV
+- **Fernando Cazon:** Configuración general, gestión de contenido, publicación de CV
+- **Micaela Perez Maggetti:** Diseño UX/UI y publicación de CV
+
+### Alcance del Sprint
+✅ Gestión completa de usuarios del equipo  
+✅ Menú de navegación principal implementado  
+✅ Páginas core del sitio creadas  
+✅ CV individuales publicados (5 integrantes)  
+✅ Formulario de contacto funcional  
+✅ Diseño responsive implementado  
+✅ Sitio publicado en hosting InfinityFree
+
+---
+
+## 2. REVISAR DOCUMENTACIÓN
+
+### Requisitos Técnicos Verificados
+- [x] WordPress instalado y funcionando
+- [x] Tema compatible con estructura de menús (Elementor)
+- [x] Capacidad para múltiples usuarios administradores
+- [x] Plugins necesarios instalados:
+  - Elementor (Page Builder)
+  - Resume Builder (CVs)
+  - Contact Form 7 (Formularios)
+
+### Estructura de Menú Planificada
+```
+📋 Menú Principal
+├── 🏠 Inicio (Home)
+│   └── 👥 Quiénes Somos
+├── 📄 Presentación
+│   ├── 🎯 Misión
+│   ├── 👁️ Visión
+│   ├── 💎 Valores
+│   └── ✅ Integrantes que aceptan el compromiso
+├── 👥 Integrantes
+│   ├── 📝 CV Marcos Piza
+│   ├── 📝 CV Lisandro Cisterna
+│   ├── 📝 CV Fernando Cazon
+│   ├── 📝 CV Micaela Perez Maggetti
+│   └── 📝 CV Ivo Konstantinow
+├── 💻 Tecnologías
+│   ├── 🐍 Python
+│   ├── 🪄 WordPress
+│   ├── ⚡ JavaScript
+│   ├── 🎨 Bootstrap
+│   ├── 🌐 PHP, HTML, CSS
+│   └── 🗃️ SQL
+├── 💼 Experiencia Laboral (preparado para Sprint 2)
+└── 📧 Contacto
+    ├── 📋 Formulario de contacto
+    ├── ✉️ Email: equipo@hola-mundo25.com
+    ├── 📞 Teléfono: +54 0800 6666
+    ├── 📍 Ubicación: Córdoba, Argentina
+    └── 🔗 Redes sociales
+```
+
+### Páginas a Crear
+
+#### 🏠 Página "Inicio"
+- **Función:** Redirige siempre al home del sitio
+- **Contenido:** Sección "Quiénes Somos" con presentación del equipo
+- **Configuración:** Establecida como página frontal en Ajustes > Lectura
+- **Diseño:** Atractivo con Elementor
+
+#### 📄 Página "Presentación"
+- **Función:** Portada institucional del sitio
+- **Contenido requerido:**
+  - **Misión:** Desarrollar soluciones web de alta calidad que superen expectativas
+  - **Visión:** Ser reconocidos como referentes en desarrollo web
+  - **Valores:** Calidad, innovación, trabajo en equipo, compromiso
+  - Consignas de valoración
+  - Listado de integrantes que las aceptan
+
+#### 👥 Páginas de CV (Individuales)
+- **Cantidad:** 5 páginas (una por integrante)
+- **Autor:** Cada página publicada por su respectivo usuario
+- **Ubicación:** Submenú de "Integrantes"
+- **Formato:** CV profesional completo
+- **Contenido de cada CV:**
+  - Información profesional y de contacto
+  - Habilidades técnicas (lenguajes, frameworks, herramientas)
+  - Experiencia laboral relevante
+  - Formación académica
+  - Idiomas
+
+#### 📧 Página "Contacto"
+- **Contenido implementado:**
+  - Formulario de contacto funcional
+  - Email: equipo@hola-mundo25.com
+  - Teléfono: +54 0800 6666
+  - Ubicación: Córdoba, Argentina
+  - Enlaces a redes sociales
+
+---
+
+## 3. REGISTRO DE PLANNING EN WIKI
+
+### Configuración de Usuarios Realizada
+
+| Usuario | Formato | Rol | Animal Avatar | Estado |
+|---------|---------|-----|---------------|--------|
+| Marcos Piza | mpiza | Administrador | 🦁 León | ✅ Creado |
+| Lisandro Cisterna | lcisterna | Administrador | 🦊 Zorro | ✅ Creado |
+| Fernando Cazon | fcazon | Administrador | 🦦 Nutria | ✅ Creado |
+| Micaela Perez Maggetti | mperezmaggetti | Administrador | 🕊️ Paloma | ✅ Creado |
+| Ivo Konstantinow | ikonstantinow | Administrador | 🐉 Dragón | ✅ Creado |
+
+### Páginas Creadas
+
+| Página | URL | Autor | Estado |
+|--------|-----|-------|--------|
+| Inicio | `/inicio` | Lisandro Cisterna | ✅ Publicada |
+| Presentación | `/presentacion` | Lisandro Cisterna | ✅ Publicada |
+| CV Marcos Piza | `/integrantes/cv-marcos-piza` | Marcos Piza | ✅ Publicada |
+| CV Lisandro Cisterna | `/integrantes/cv-lisandro-cisterna` | Lisandro Cisterna | ✅ Publicada |
+| CV Fernando Cazon | `/integrantes/cv-fernando-cazon` | Fernando Cazon | ✅ Publicada |
+| CV Micaela Perez Maggetti | `/integrantes/cv-micaela-perez` | Micaela Perez Maggetti | ✅ Publicada |
+| CV Ivo Konstantinow | `/integrantes/cv-ivo-konstantinow` | Ivo Konstantinow | ✅ Publicada |
+| Contacto | `/contacto` | Ivo Konstantinow | ✅ Publicada |
+
+### Menú Principal Configurado
+
+**Nombre del Menú:** Menú Principal  
+**Ubicación:** Header/Navegación Principal  
+**Items configurados:** 6 opciones principales
+
+**Configuración del Menú:**
+```
+- Inicio (Página: Inicio)
+- Presentación (Página: Presentación)
+- Integrantes (Submenú)
+  ↳ CV Marcos Piza
+  ↳ CV Lisandro Cisterna
+  ↳ CV Fernando Cazon
+  ↳ CV Micaela Perez Maggetti
+  ↳ CV Ivo Konstantinow
+- Tecnologías (Páginas individuales por tecnología)
+  ↳ Python
+  ↳ WordPress
+  ↳ JavaScript
+  ↳ Bootstrap
+  ↳ PHP, HTML, CSS
+  ↳ SQL
+- Experiencia Laboral (Preparado para Sprint 2)
+- Contacto (Página: Contacto)
+```
+
+### Configuración WordPress Ajustada
+
+**Ajustes > Lectura:**
+- Página de inicio: "Inicio"
+- Página de entradas: Blog (para Sprint 2)
+
+**Ajustes > Enlaces Permanentes:**
+- Estructura: Nombre de entrada (recomendado)
+- URL ejemplo: `hola-mundo25.page.gd/nombre-pagina`
+
+---
+
+## 4. ISSUES EN KANBAN
+
+### 4.1 Asignar Issues
+
+#### Issue #1: Gestión de Usuarios
+- **Título:** Crear usuarios de administrador para cada integrante
+- **Descripción:** Configurar 5 usuarios administradores siguiendo el formato [nombre/pinicial][apellido]
+- **Asignado a:** Marcos Piza
+- **Prioridad:** Alta
+- **Estado:** ✅ Completado
+
+#### Issue #2: Estructura de Menú
+- **Título:** Diseñar e implementar menú de navegación principal
+- **Descripción:** Crear menú con 6 opciones principales incluyendo submenús para Integrantes y Tecnologías
+- **Asignado a:** Marcos Piza
+- **Prioridad:** Alta
+- **Estado:** ✅ Completado
+
+#### Issue #3: Página Inicio
+- **Título:** Crear y configurar página de Inicio
+- **Descripción:** Desarrollar página home con sección "Quiénes Somos" y configurarla como página frontal usando Elementor
+- **Asignado a:** Lisandro Cisterna
+- **Prioridad:** Alta
+- **Estado:** ✅ Completado
+
+#### Issue #4: Página Presentación
+- **Título:** Desarrollar página de Presentación institucional
+- **Descripción:** Incluir Misión, Visión, Valores, consignas de valoración y listado de integrantes
+- **Asignado a:** Lisandro Cisterna
+- **Prioridad:** Alta
+- **Estado:** ✅ Completado
+
+#### Issue #5: CV Individual - Marcos Piza
+- **Título:** Publicar CV personal Marcos Piza
+- **Descripción:** Crear y publicar página de CV usando usuario propio con Resume Builder
+- **Asignado a:** Marcos Piza
+- **Prioridad:** Media
+- **Estado:** ✅ Completado
+
+#### Issue #6: CV Individual - Lisandro Cisterna
+- **Título:** Publicar CV personal Lisandro Cisterna
+- **Descripción:** Crear y publicar página de CV usando usuario propio con Resume Builder
+- **Asignado a:** Lisandro Cisterna
+- **Prioridad:** Media
+- **Estado:** ✅ Completado
+
+#### Issue #7: CV Individual - Fernando Cazon
+- **Título:** Publicar CV personal Fernando Cazon
+- **Descripción:** Crear y publicar página de CV usando usuario propio con Resume Builder
+- **Asignado a:** Fernando Cazon
+- **Prioridad:** Media
+- **Estado:** ✅ Completado
+
+#### Issue #8: CV Individual - Micaela Perez Maggetti
+- **Título:** Publicar CV personal Micaela Perez Maggetti
+- **Descripción:** Crear y publicar página de CV usando usuario propio con Resume Builder
+- **Asignado a:** Micaela Perez Maggetti
+- **Prioridad:** Media
+- **Estado:** ✅ Completado
+
+#### Issue #9: CV Individual - Ivo Konstantinow
+- **Título:** Publicar CV personal Ivo Konstantinow
+- **Descripción:** Crear y publicar página de CV usando usuario propio con Resume Builder
+- **Asignado a:** Ivo Konstantinow
+- **Prioridad:** Media
+- **Estado:** ✅ Completado
+
+#### Issue #10: Página de Contacto
+- **Título:** Implementar página de Contacto
+- **Descripción:** Crear página con formulario Contact Form 7, email, teléfono, ubicación y redes sociales
+- **Asignado a:** Ivo Konstantinow
+- **Prioridad:** Alta
+- **Estado:** ✅ Completado
+
+#### Issue #11: Publicación en Hosting
+- **Título:** Deployar sitio en InfinityFree
+- **Descripción:** Configurar hosting, subir archivos y configurar base de datos
+- **Asignado a:** Fernando Cazon
+- **Prioridad:** Alta
+- **Estado:** ✅ Completado
+
+### 4.2 Gestionar Issues en Kanban
+
+#### Columnas del Kanban
+
+**📋 Backlog**
+- [Vacío - todos los issues fueron procesados]
+
+**🔄 En Progreso**
+- [Vacío - todos los issues completados]
+
+**✅ Completado**
+- Issue #1: Gestión de Usuarios
+- Issue #2: Estructura de Menú
+- Issue #3: Página Inicio
+- Issue #4: Página Presentación
+- Issue #5: CV Individual - Marcos Piza
+- Issue #6: CV Individual - Lisandro Cisterna
+- Issue #7: CV Individual - Fernando Cazon
+- Issue #8: CV Individual - Micaela Perez Maggetti
+- Issue #9: CV Individual - Ivo Konstantinow
+- Issue #10: Página de Contacto
+- Issue #11: Publicación en Hosting
+
+---
+
+## 📸 Evidencias y Capturas
+
+### Panel de Usuarios WordPress
+📁 [[Ver captura en Drive](https://drive.google.com/drive/u/0/folders/1ZbOh0po2KCOp_kxjSQrDoM8QXvcutq64)](https://drive.google.com/drive/u/0/folders/1ZbOh0po2KCOp_kxjSQrDoM8QXvcutq64)
+
+*Muestra el listado de los 5 usuarios creados con rol de administrador*
+
+---
+
+### Configuración de Menú
+📁 [[Ver captura en Drive](https://drive.google.com/drive/u/0/folders/1ZbOh0po2KCOp_kxjSQrDoM8QXvcutq64)](https://drive.google.com/drive/u/0/folders/1ZbOh0po2KCOp_kxjSQrDoM8QXvcutq64)
+
+*Pantalla de gestión de menús con estructura completa y submenús*
+
+---
+
+### Página Inicio (Home)
+📁 [[Ver captura en Drive](https://drive.google.com/drive/u/0/folders/1ZbOh0po2KCOp_kxjSQrDoM8QXvcutq64)](https://drive.google.com/drive/u/0/folders/1ZbOh0po2KCOp_kxjSQrDoM8QXvcutq64)
+
+*Vista pública de la página de inicio con sección "Quiénes Somos"*
+
+---
+
+### Página Presentación
+📁 [[Ver captura en Drive](https://drive.google.com/drive/u/0/folders/1ZbOh0po2KCOp_kxjSQrDoM8QXvcutq64)](https://drive.google.com/drive/u/0/folders/1ZbOh0po2KCOp_kxjSQrDoM8QXvcutq64)
+
+*Vista con Misión, Visión, Valores y listado de integrantes*
+
+---
+
+### Currículums Vitae (CVs)
+📁 [[Ver capturas en Drive](https://drive.google.com/drive/u/0/folders/1ZbOh0po2KCOp_kxjSQrDoM8QXvcutq64)](https://drive.google.com/drive/u/0/folders/1ZbOh0po2KCOp_kxjSQrDoM8QXvcutq64)
+
+*Cada integrante capturó su propia página de CV publicada, mostrando autor correcto*
+
+---
+
+### Sección Tecnologías
+📁 [[Ver captura en Drive](https://drive.google.com/drive/u/0/folders/1ZbOh0po2KCOp_kxjSQrDoM8QXvcutq64)](https://drive.google.com/drive/u/0/folders/1ZbOh0po2KCOp_kxjSQrDoM8QXvcutq64)
+
+*Páginas individuales por cada tecnología del equipo (Python, WordPress, JavaScript, Bootstrap, PHP/HTML/CSS, SQL)*
+
+---
+
+### Página de Contacto
+📁 [[Ver captura en Drive](https://drive.google.com/drive/u/0/folders/1ZbOh0po2KCOp_kxjSQrDoM8QXvcutq64)](https://drive.google.com/drive/u/0/folders/1ZbOh0po2KCOp_kxjSQrDoM8QXvcutq64)
+
+*Vista con formulario, email, teléfono, ubicación y redes sociales implementados*
+
+---
+
+**📁 Carpeta general de evidencias:** [[Drive - Sprint 1](https://drive.google.com/drive/folders/1HWUTEAYEACHWklDIPeyT_wg24S00z0Pt?usp=sharing)](https://drive.google.com/drive/folders/1HWUTEAYEACHWklDIPeyT_wg24S00z0Pt?usp=sharing)
+
+---
+
+## ✅ Checklist de Validación
+
+- [x] Todos los integrantes tienen usuario de administrador creado
+- [x] Menú principal está visible en el sitio público
+- [x] Página Inicio configurada como home y funcional
+- [x] Página Presentación incluye Misión, Visión y Valores
+- [x] Los 5 CV están publicados por sus respectivos autores
+- [x] Página de Contacto tiene múltiples formas de contacto
+- [x] Submenú "Integrantes" contiene los 5 CV
+- [x] Navegación del sitio es intuitiva y funcional
+- [x] Diseño responsive implementado con Elementor
+- [x] Sitio publicado en InfinityFree
+- [x] Páginas de tecnologías creadas y vinculadas al menú
+
+---
+
+## 🛠️ Tecnologías y Herramientas Utilizadas
+
+### CMS y Hosting
+- **CMS:** WordPress (última versión)
+- **Page Builder:** Elementor
+- **Tema:** Personalizado con Elementor
+- **Hosting:** InfinityFree
+- **Dominio:** hola-mundo25.page.gd
+
+### Plugins Esenciales
+- **Elementor:** Diseño y construcción de páginas
+- **Resume Builder:** Creación de CVs profesionales
+- **Contact Form 7:** Formularios de contacto
+- **Manage Builder:** Gestión de contenido
+
+### Tecnologías del Equipo
+- 🐍 **Python:** Desarrollo backend y scripting
+- 🪄 **WordPress:** CMS y desarrollo web
+- ⚡ **JavaScript:** Interactividad frontend
+- 🎨 **Bootstrap:** Framework CSS responsive
+- 🌐 **PHP, HTML, CSS:** Tecnologías web fundamentales
+- 🗃️ **SQL:** Gestión de bases de datos
+
+---
+
+## 📊 Resultados del Sprint 1
+
+### ✅ Entregables Completados
+
+- ✅ 5 usuarios administrativos creados
+- ✅ Menú de navegación principal implementado
+- ✅ Página Inicio configurada y diseñada con Elementor
+- ✅ Página Presentación con Misión, Visión y Valores
+- ✅ Página Contacto con múltiples opciones funcionales
+- ✅ 5 CV individuales creados y publicados
+- ✅ Integración de CVs en submenú de Integrantes
+- ✅ 6 páginas de tecnologías creadas
+- ✅ Diseño responsive implementado
+- ✅ Avatar de animalitos para cada integrante
+- ✅ Sitio publicado en hosting InfinityFree
+
+### 🎭 Sistema de Avatares
+
+Cada integrante tiene un animal representativo que refleja su personalidad y aporte al equipo:
+
+| Integrante | Animal | Representación | Color |
+|------------|--------|----------------|-------|
+| Marcos Piza | 🦁 León | Liderazgo y dirección | Naranja/Dorado |
+| Lisandro Cisterna | 🦊 Zorro | Astucia y creatividad | Verde |
+| Fernando Cazon | 🦦 Nutria | Trabajo en equipo | Azul |
+| Micaela Perez Maggetti | 🕊️ Paloma | Creatividad y paz | Púrpura |
+| Ivo Konstantinow | 🐉 Dragón | Poder y conocimiento | Rojo |
+
+---
+
+## 🌐 URLs del Proyecto
+
+- **🌍 Sitio en Producción:** http://hola-mundo25.page.gd/
+- **⚙️ Panel Administrativo:** http://hola-mundo25.page.gd/wp-admin
+- **📁 Repositorio GitHub:** https://github.com/Hola-Mundo25/holamundo25web
+- **📸 Drive de Evidencias:** https://drive.google.com/drive/folders/1HWUTEAYEACHWklDIPeyT_wg24S00z0Pt?usp=sharing
+
+### Credenciales de Acceso
+- **Usuario administrador:** admin
+- **Contraseña:** holamundo25
+- ⚠️ *Credenciales solo para el equipo de desarrollo*
+
+---
+
+## 📝 Notas del Sprint 1
+
+### ✅ Logros Destacados
+- Todos los usuarios creados tienen privilegios de administrador
+- Cada CV fue publicado por su respectivo autor para validación
+- Implementación exitosa de diseño responsive con Elementor
+- Sistema de avatares de animalitos implementado
+- Sitio deployado exitosamente en InfinityFree
+
+### ⚠️ Consideraciones
+- Las secciones "Tecnologías" tienen páginas básicas que se expandirán en Sprint 2
+- La sección "Experiencia Laboral" está en el menú pero sin contenido (preparada para Sprint 2 con blog)
+- El formulario de contacto fue configurado con Contact Form 7
+- Los permalinks están configurados como "Nombre de entrada"
+
+### 🔧 Configuraciones Técnicas
+- WordPress configurado en modo multiusuario
+- Elementor como constructor principal de páginas
+- Contact Form 7 configurado para envíos de email
+- Resume Builder utilizado para CVs profesionales
+
+---
+
+## 🔄 Retrospectiva
+
+### ¿Qué funcionó bien?
+- Excelente coordinación del equipo para la creación de usuarios y contenido
+- Implementación efectiva de Elementor para diseño responsive
+- Cada integrante cumplió con la publicación de su CV
+- Deployment exitoso en InfinityFree sin mayores inconvenientes
+- Sistema de avatares agregó personalidad al equipo
+
+### ¿Qué podemos mejorar?
+- Optimizar el tiempo de carga de páginas con Elementor
+- Establecer una guía de estilo más consistente desde el inicio
+- Mejorar la comunicación sobre cambios en la estructura del menú
+
+### Lecciones Aprendidas
+- La importancia de configurar correctamente los permalinks desde el inicio
+- Elementor facilita el diseño pero requiere cuidado con el performance
+- La publicación individual de CVs garantiza la autoría y validación
+- El sistema de avatares mejoró la identidad del equipo
+
+---
+
+**📅 Última Actualización:** 19/09/25  
+**📊 Estado:** ✅ Sprint 1 Completado  
+**🏆 Versión:** 1.0.0  
+**➡️ Siguiente Sprint:** Sprint 2 - Contenido Técnico y Finalización
