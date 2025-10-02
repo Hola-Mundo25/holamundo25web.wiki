@@ -399,42 +399,42 @@ Ivo Konstantinow | ikonstantinow | Especialista en Base de Datos | 🐉 Dragón 
 ---
 
 ### Configuración de Menú
-📁 [[Ver captura en Drive](https://drive.google.com/drive/u/0/folders/1ZbOh0po2KCOp_kxjSQrDoM8QXvcutq64)](https://drive.google.com/drive/u/0/folders/1ZbOh0po2KCOp_kxjSQrDoM8QXvcutq64)
+https://drive.google.com/file/d/1kPY4PpIzu2dcIwGVfo2Jwn4XeklDQbi1/view?usp=drive_link
 
 *Pantalla de gestión de menús con estructura completa y submenús*
 
 ---
 
 ### Página Inicio (Home)
-📁 [[Ver captura en Drive](https://drive.google.com/drive/u/0/folders/1ZbOh0po2KCOp_kxjSQrDoM8QXvcutq64)](https://drive.google.com/drive/u/0/folders/1ZbOh0po2KCOp_kxjSQrDoM8QXvcutq64)
+https://drive.google.com/file/d/1kPY4PpIzu2dcIwGVfo2Jwn4XeklDQbi1/view?usp=drive_link
 
 *Vista pública de la página de inicio con sección "Quiénes Somos"*
 
 ---
 
 ### Página Presentación
-📁 [[Ver captura en Drive](https://drive.google.com/drive/u/0/folders/1ZbOh0po2KCOp_kxjSQrDoM8QXvcutq64)](https://drive.google.com/drive/u/0/folders/1ZbOh0po2KCOp_kxjSQrDoM8QXvcutq64)
+https://drive.google.com/file/d/1NfY33M7k_91ZS3jkmhThQ8QXyyjsNl2j/view?usp=drive_link
 
 *Vista con Misión, Visión, Valores y listado de integrantes*
 
 ---
 
 ### Currículums Vitae (CVs)
-📁 [[Ver capturas en Drive](https://drive.google.com/drive/u/0/folders/1ZbOh0po2KCOp_kxjSQrDoM8QXvcutq64)](https://drive.google.com/drive/u/0/folders/1ZbOh0po2KCOp_kxjSQrDoM8QXvcutq64)
+https://drive.google.com/file/d/1oHI6kSbMTvE7O7FvAU3RS_yJ4UrF7Bx0/view?usp=drive_link
 
 *Cada integrante capturó su propia página de CV publicada, mostrando autor correcto*
 
 ---
 
 ### Sección Tecnologías
-📁 [[Ver captura en Drive](https://drive.google.com/drive/u/0/folders/1ZbOh0po2KCOp_kxjSQrDoM8QXvcutq64)](https://drive.google.com/drive/u/0/folders/1ZbOh0po2KCOp_kxjSQrDoM8QXvcutq64)
+https://drive.google.com/file/d/1xFWO4qVswaa2am5RcncBn5opbvlihXo6/view?usp=drive_link
 
 *Páginas individuales por cada tecnología del equipo (Python, WordPress, JavaScript, Bootstrap, PHP/HTML/CSS, SQL)*
 
 ---
 
 ### Página de Contacto
-📁 [[Ver captura en Drive](https://drive.google.com/drive/u/0/folders/1ZbOh0po2KCOp_kxjSQrDoM8QXvcutq64)](https://drive.google.com/drive/u/0/folders/1ZbOh0po2KCOp_kxjSQrDoM8QXvcutq64)
+https://drive.google.com/file/d/19cnOYD7llgZjpJi9sqRlsCoes-9nyUcT/view?usp=drive_link
 
 *Vista con formulario, email, teléfono, ubicación y redes sociales implementados*
 
