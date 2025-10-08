@@ -167,9 +167,8 @@ Ivo Konstantinow | ikonstantinow | Especialista en Base de Datos | 🐉 Dragón 
 ├── 💻 Tecnologías
 │   ├── 🐍 Python
 │   ├── 🪄 WordPress
-│   ├── ⚡ JavaScript
 │   ├── 🎨 Bootstrap
-│   ├── 🌐 PHP, HTML, CSS
+│   ├── 🌐 HTML, CSS
 │   └── 🗃️ SQL
 ├── 💼 Experiencia Laboral (preparado para Sprint 2)
 └── 📧 Contacto
@@ -474,13 +473,13 @@ https://drive.google.com/file/d/19cnOYD7llgZjpJi9sqRlsCoes-9nyUcT/view?usp=drive
 - **Resume Builder:** Creación de CVs profesionales
 - **Contact Form 7:** Formularios de contacto
 - **Manage Builder:** Gestión de contenido
+- **WP mail SMTP:** Gestión y mejora de envíos de correos electrónicos
 
 ### Tecnologías del Equipo
 - 🐍 **Python:** Desarrollo backend y scripting
 - 🪄 **WordPress:** CMS y desarrollo web
-- ⚡ **JavaScript:** Interactividad frontend
 - 🎨 **Bootstrap:** Framework CSS responsive
-- 🌐 **PHP, HTML, CSS:** Tecnologías web fundamentales
+- 🌐 **HTML, CSS:** Tecnologías web fundamentales
 - 🗃️ **SQL:** Gestión de bases de datos
 
 ---
@@ -549,6 +548,7 @@ Cada integrante tiene un animal representativo que refleja su personalidad y apo
 - Elementor como constructor principal de páginas
 - Contact Form 7 configurado para envíos de email
 - Resume Builder utilizado para CVs profesionales
+- WP mail SMTP utilizado para envíos de mails
 
 ---
 
