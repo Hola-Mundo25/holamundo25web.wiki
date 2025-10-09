@@ -9,7 +9,7 @@
 - Validar y documentar todos los entregables
 
 ### Duración
-**Semana 2** | **Fecha Inicio:** 19/09/25 | **Fecha Fin:** 26/09/25
+**Semana 2** | **Fecha Inicio:**  viernes, 26 septiembre 2025, 12:00 AM  | **Fecha Fin:**  jueves, 9 octubre 2025, 11:59 PM
 
 ### Equipo de Trabajo
 
