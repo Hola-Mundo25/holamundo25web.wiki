@@ -88,7 +88,7 @@ Cada integrante debe proporcionar capturas de:
 |--------|----------|----------------------|
 | **Sprint 0** | Semana 1-2 | ✅ Configuración inicial y documentación |
 | **Sprint 1** | Semana 3-4 | ✅Estructura del sitio y contenido del equipo |
-| **Sprint 2** | Semana 5-6 | Contenido técnico y finalización |
+| **Sprint 2** | Semana 5-6 | ✅Contenido técnico y finalización |
 
 ###  Enlaces Importantes
 
