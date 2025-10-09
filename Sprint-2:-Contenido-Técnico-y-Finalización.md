@@ -607,19 +607,27 @@
 
 ## 7. RETROSPECTIVA
 
-### ¿Qué funcionó bien?
-- [Se completará al finalizar el sprint]
 
-### ¿Qué podemos mejorar?
-- [Se completará al finalizar el sprint]
 
-### Lecciones Aprendidas
-- [Se completará al finalizar el sprint]
+Retrospectiva del Sprint 2
+objetivo: Este Sprint se centra en el contenido técnico, la implementación de los blogs, las etiquetas y la revisión final antes de la entrega.
 
----
+1) ¿Qué funcionó bien?
+* Entrega de historias de usuario a tiempo
+* Colaboración entre equipos de desarrollo
+ 2) ¿Qué podemos mejorar?
+ * Mejora en la estimación de esfuerzo
+ * Comunicación en daily
+ 3) Lecciones aprendidas
+ * Documentar decisiones clave para futura referencia
 
-**📅 Inicio:** 19/09/25  
-**📅 Fin:** 26/09/25  
+***
+
+
+
+**📅 Inicio:**  viernes, 26 septiembre 2025, 12:00 AM  
+
+**📅 Fin:**  jueves, 9 octubre 2025, 11:59 PM
 **📊 Estado:** 🔄 En Progreso  
 **👨‍💼 Scrum Master:** Ivo Konstantinow  
 **👥 Equipo:** 4 integrantes
