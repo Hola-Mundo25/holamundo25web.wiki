@@ -618,6 +618,8 @@ objetivo: Este Sprint se centra en el contenido técnico, la implementación de 
  2) ¿Qué podemos mejorar?
  * Mejora en la estimación de esfuerzo
  * Comunicación en daily
+ * Detectar problemas y errores a tiempo
+ * Mejor planificacion de tareas
  3) Lecciones aprendidas
  * Documentar decisiones clave para futura referencia
 
